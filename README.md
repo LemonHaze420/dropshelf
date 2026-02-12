@@ -1,6 +1,7 @@
 # dropspot
 
 "drop shelf" for files + pasted text.
+<img width="1204" height="755" alt="image" src="https://github.com/user-attachments/assets/0f250b27-05d3-45f4-a98a-738856b6f9c9" />
 
 ## Build
 
